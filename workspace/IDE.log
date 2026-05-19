@@ -1,0 +1,31 @@
+13:12:01 DEBUG : Logs will be stored at 'D:/HK6/HWSW/workspace/IDE.log'.
+13:12:09 INFO  : Launching XSCT server: xsct.bat -n  -interactive D:\HK6\HWSW\workspace\temp_xsdb_launch_script.tcl
+13:12:10 INFO  : Platform repository initialization has completed.
+13:12:10 INFO  : Registering command handlers for Vitis TCF services
+13:12:15 INFO  : XSCT server has started successfully.
+13:12:15 INFO  : Successfully done setting XSCT server connection channel  
+13:12:15 INFO  : plnx-install-location is set to ''
+13:12:27 INFO  : Successfully done setting workspace for the tool. 
+13:12:27 INFO  : Successfully done query RDI_DATADIR 
+16:11:37 DEBUG : Logs will be stored at 'D:/HK6/HWSW/workspace/IDE.log'.
+16:11:50 INFO  : Launching XSCT server: xsct.bat -n  -interactive D:\HK6\HWSW\workspace\temp_xsdb_launch_script.tcl
+16:11:52 INFO  : Platform repository initialization has completed.
+16:11:53 INFO  : Registering command handlers for Vitis TCF services
+16:11:55 INFO  : XSCT server has started successfully.
+16:11:57 INFO  : plnx-install-location is set to ''
+16:11:57 INFO  : Successfully done setting XSCT server connection channel  
+16:11:57 INFO  : Successfully done query RDI_DATADIR 
+16:11:57 INFO  : Successfully done setting workspace for the tool. 
+21:36:47 DEBUG : Logs will be stored at 'D:/HK6/HWSW/workspace/IDE.log'.
+21:36:50 INFO  : Launching XSCT server: xsct.bat -n  -interactive D:\HK6\HWSW\workspace\temp_xsdb_launch_script.tcl
+21:36:51 INFO  : Registering command handlers for Vitis TCF services
+21:36:52 INFO  : Platform repository initialization has completed.
+21:36:55 INFO  : XSCT server has started successfully.
+21:37:04 INFO  : plnx-install-location is set to ''
+21:37:04 INFO  : Successfully done setting XSCT server connection channel  
+21:37:04 INFO  : Successfully done query RDI_DATADIR 
+21:37:05 INFO  : Successfully done setting workspace for the tool. 
+21:42:29 INFO  : Result from executing command 'getProjects': led_blink
+21:42:29 INFO  : Result from executing command 'getPlatforms': xilinx_zcu102_base_202220_1|D:/HK6/HWSW/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_202220_1/xilinx_zcu102_base_202220_1.xpfm;xilinx_zcu102_base_dfx_202220_1|D:/HK6/HWSW/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_dfx_202220_1/xilinx_zcu102_base_dfx_202220_1.xpfm;xilinx_zcu104_base_202220_1|D:/HK6/HWSW/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu104_base_202220_1/xilinx_zcu104_base_202220_1.xpfm
+21:46:19 INFO  : Result from executing command 'getProjects': led_blink
+21:46:19 INFO  : Result from executing command 'getPlatforms': led_blink|D:/HK6/HWSW/workspace/led_blink/export/led_blink/led_blink.xpfm;xilinx_zcu102_base_202220_1|D:/HK6/HWSW/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_202220_1/xilinx_zcu102_base_202220_1.xpfm;xilinx_zcu102_base_dfx_202220_1|D:/HK6/HWSW/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_dfx_202220_1/xilinx_zcu102_base_dfx_202220_1.xpfm;xilinx_zcu104_base_202220_1|D:/HK6/HWSW/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu104_base_202220_1/xilinx_zcu104_base_202220_1.xpfm
